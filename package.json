@@ -1,0 +1,28 @@
+{
+	"name": "codex",
+	"version": "1.0.0",
+	"description": "> **A Centralised Police Deployment & Rotation Dashboard for Large-Scale Public Events**  \r > Built for **Hack de Science – Ojass '26** | NIT Jamshedpur",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Aryan2024ee/CodeX.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"bugs": {
+		"url": "https://github.com/Aryan2024ee/CodeX/issues"
+	},
+	"homepage": "https://github.com/Aryan2024ee/CodeX#readme",
+	"dependencies": {
+		"cors": "^2.8.6",
+		"dotenv": "^17.3.1",
+		"express": "^5.2.1",
+		"pg": "^8.19.0"
+	}
+}
